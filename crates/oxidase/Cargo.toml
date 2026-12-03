@@ -17,8 +17,8 @@ name = "all"
 path = "tests/all.rs"
 
 [dependencies]
-oxidase-macro = { path = "../oxidase-macro", version = "0.4.11" }
-oxidase-floating-ui = { path = "../oxidase-floating-ui", version = "0.4.11" }
+oxidase-macro = { path = "../oxidase-macro", version = "0.4.12" }
+oxidase-floating-ui = { path = "../oxidase-floating-ui", version = "0.4.12" }
 
 dioxus.workspace = true
 serde.workspace = true
