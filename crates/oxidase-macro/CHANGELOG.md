@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.12](https://github.com/techton7/oxidase/compare/oxidase-macro-v0.4.11...oxidase-macro-v0.4.12) - 2026-12-03
+
+### Other
+
+- *(readme)* align unified Web/Blitz runtime positioning and remove internal oxidase-native-runner
+
 ## [0.1.5](https://github.com/techton7/oxidase/compare/oxidase-macro-v0.1.4...oxidase-macro-v0.1.5) - 2026-09-22
 
 ### Added
